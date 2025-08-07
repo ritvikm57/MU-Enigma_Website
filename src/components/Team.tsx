@@ -187,7 +187,9 @@ const teamData: Record<TeamYear, TeamProps[]> = {
       ],
     },
   ],
-  "2025-2026": [], // Will be populated later
+  "2025-2026": [
+    
+  ], // Will be populated later
 };
 // Main Component
 export const Team = () => {
