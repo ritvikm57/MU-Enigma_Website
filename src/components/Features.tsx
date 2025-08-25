@@ -30,7 +30,7 @@ const features: FeatureProps[] = [
     icon: <GiftIcon />,
     title: "Prizes",
     description:
-      "Enigma has the most snazzy prizes in cash, goodies, stickers, certificates, pizzas and whatever we want ",
+      "Enigma has the most snazzy prizes in cash, goodies, stickers, certificates, and whatever we want ",
   },
 ];
 
@@ -62,7 +62,22 @@ export const Features = () => {
                 {title}
               </CardTitle>
             </CardHeader>
-            <CardContent>{description}</CardContent>
+            <CardContent>
+              {title === "Prizes" ? (
+                <div>
+                  {description}
+                  <button 
+                    className="text-inherit bg-transparent border-none p-0 m-0 font-inherit cursor-text hover:cursor-pointer"
+                    onClick={() => window.open("https://era-of-web-play.vercel.app/", "_blank")}
+                  >
+                    pizzas
+                  </button>
+                  {" and whatever we want"}
+                </div>
+              ) : (
+                description
+              )}
+            </CardContent>
           </Card>
         ))}
       </div>
